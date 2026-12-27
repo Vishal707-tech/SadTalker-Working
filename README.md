@@ -296,3 +296,31 @@ All the copyrights of the demo images and audio are from community users or the 
 
 
 <!-- Spelling fixed on Tuesday, September 12, 2023 by @fakerybakery (https://github.com/fakerybakery). These changes are licensed under the Apache 2.0 license. -->
+
+---
+
+## My Tested Local Setup (Windows)
+
+- Python: 3.8.10
+- PyTorch: 1.12.1+cu113
+- Torchvision: 0.13.1+cu113
+- Torchaudio: 0.12.1
+- NumPy: 1.23.4
+- OpenCV: 4.8.1
+- Gradio: 3.50.2
+- GPU: NVIDIA RTX 3050 Laptop GPU (4 GB VRAM)
+- RAM: 16 GB
+
+CUDA was successfully detected by PyTorch.
+
+### Launch
+
+Run this from the SadTalker repository with the virtual environment activated:
+
+```powershell
+python -c "from app_sadtalker import sadtalker_demo; demo=sadtalker_demo(); demo.queue(); demo.launch()"
+```
+
+Open http://127.0.0.1:7860 in your browser.
+
+**Note:** Download the required model checkpoints separately; they are not included in this repository.
